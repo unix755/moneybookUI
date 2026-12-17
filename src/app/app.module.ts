@@ -11,7 +11,6 @@ import {registerLocaleData} from "@angular/common"
 import {NzLayoutModule} from "ng-zorro-antd/layout"
 import {NzMenuModule} from "ng-zorro-antd/menu"
 import {NzButtonModule} from "ng-zorro-antd/button"
-import {NzMessageModule} from "ng-zorro-antd/message"
 import {NzTableModule} from "ng-zorro-antd/table"
 import {NzBadgeModule} from "ng-zorro-antd/badge"
 import {NzModalModule} from "ng-zorro-antd/modal"
@@ -65,11 +64,9 @@ registerLocaleData(zh)
     imports: [
         AppRoutingModule,
         BrowserModule,
-        NoopAnimationsModule,
         NzLayoutModule,
         NzMenuModule,
         NzButtonModule,
-        NzMessageModule,
         NzTableModule,
         NzBadgeModule,
         NzModalModule,
