@@ -9,7 +9,8 @@ import {TRANSACTION_INPUT, TRANSACTION_OUTPUT, TransactionTableHeaders} from "..
 @Component({
     selector: "app-component-transaction",
     templateUrl: "./transaction.component.html",
-    styleUrls: ["./transaction.component.css"]
+    styleUrls: ["./transaction.component.css"],
+    standalone: false
 })
 
 export class TransactionComponent implements OnInit {

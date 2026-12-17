@@ -8,7 +8,8 @@ import {TypeService} from "../../service/type.service"
 @Component({
     selector: "app-component-type",
     templateUrl: "./type.component.html",
-    styleUrls: ["./type.component.css"]
+    styleUrls: ["./type.component.css"],
+    standalone: false
 })
 export class TypeComponent implements OnInit {
 // 编辑器子组件观察器

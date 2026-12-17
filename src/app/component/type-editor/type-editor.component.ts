@@ -4,7 +4,8 @@ import {TYPE} from "../../share/definition/type"
 @Component({
     selector: "app-component-type-editor",
     templateUrl: "./type-editor.component.html",
-    styleUrls: ["./type-editor.component.css"]
+    styleUrls: ["./type-editor.component.css"],
+    standalone: false
 })
 export class TypeEditorComponent {
     // 对话框变量

@@ -13,7 +13,8 @@ import {TransactionStatus} from "../../share/definition/transactionStatus"
 @Component({
     selector: "app-component-transaction-editor",
     templateUrl: "./transaction-editor.component.html",
-    styleUrls: ["./transaction-editor.component.css"]
+    styleUrls: ["./transaction-editor.component.css"],
+    standalone: false
 })
 export class TransactionEditorComponent implements OnInit {
     // 对话框变量

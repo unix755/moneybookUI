@@ -8,7 +8,8 @@ import {ProductEditorComponent} from "../product-editor/product-editor.component
 @Component({
     selector: "app-component-product",
     templateUrl: "./product.component.html",
-    styleUrls: ["./product.component.css"]
+    styleUrls: ["./product.component.css"],
+    standalone: false
 })
 
 export class ProductComponent implements OnInit {

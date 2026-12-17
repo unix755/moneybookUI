@@ -2,7 +2,8 @@ import {Pipe, PipeTransform} from "@angular/core"
 import {TransactionStatus} from "../share/definition/transactionStatus"
 
 @Pipe({
-    name: "status"
+    name: "status",
+    standalone: false
 })
 export class StatusPipe implements PipeTransform {
     transform($status: string): string {

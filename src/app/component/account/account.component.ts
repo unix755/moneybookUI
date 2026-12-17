@@ -8,7 +8,8 @@ import {AccountService} from "../../service/account.service"
 @Component({
     selector: "app-component-account",
     templateUrl: "./account.component.html",
-    styleUrls: ["./account.component.css"]
+    styleUrls: ["./account.component.css"],
+    standalone: false
 })
 
 export class AccountComponent implements OnInit {

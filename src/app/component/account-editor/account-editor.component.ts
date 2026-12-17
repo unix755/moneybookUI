@@ -4,7 +4,8 @@ import {ACCOUNT} from "../../share/definition/account"
 @Component({
     selector: "app-component-account-editor",
     templateUrl: "./account-editor.component.html",
-    styleUrls: ["./account-editor.component.css"]
+    styleUrls: ["./account-editor.component.css"],
+    standalone: false
 })
 export class AccountEditorComponent {
     // 对话框变量

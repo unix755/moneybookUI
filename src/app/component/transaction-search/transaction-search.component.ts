@@ -16,7 +16,8 @@ import {AccountService} from "../../service/account.service"
 @Component({
     selector: "app-component-transaction-search",
     templateUrl: "./transaction-search.component.html",
-    styleUrls: ["./transaction-search.component.css"]
+    styleUrls: ["./transaction-search.component.css"],
+    standalone: false
 })
 export class TransactionSearchComponent implements OnInit {
     // 编辑器子组件观察器

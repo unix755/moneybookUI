@@ -4,7 +4,8 @@ import {PRODUCT} from "../../share/definition/product"
 @Component({
     selector: "app-component-product-editor",
     templateUrl: "./product-editor.component.html",
-    styleUrls: ["./product-editor.component.css"]
+    styleUrls: ["./product-editor.component.css"],
+    standalone: false
 })
 export class ProductEditorComponent {
     // 对话框变量
