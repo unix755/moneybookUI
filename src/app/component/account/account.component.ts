@@ -1,4 +1,4 @@
-import {Component, OnInit, ViewChild} from "@angular/core"
+import {Component, OnInit, ViewChild, ChangeDetectionStrategy} from "@angular/core"
 import {HttpErrorResponse} from "@angular/common/http"
 import {NzMessageService} from "ng-zorro-antd/message"
 import {ACCOUNT, AccountTableHeaders} from "../../share/definition/account"
@@ -9,6 +9,7 @@ import {AccountService} from "../../service/account.service"
     selector: "app-component-account",
     templateUrl: "./account.component.html",
     styleUrls: ["./account.component.css"],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 

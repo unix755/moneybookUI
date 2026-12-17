@@ -1,4 +1,4 @@
-import {Component, OnInit, ViewChild} from "@angular/core"
+import {Component, OnInit, ViewChild, ChangeDetectionStrategy} from "@angular/core"
 import {HttpErrorResponse} from "@angular/common/http"
 import {NzMessageService} from "ng-zorro-antd/message"
 import {TypeEditorComponent} from "../type-editor/type-editor.component"
@@ -9,6 +9,7 @@ import {TypeService} from "../../service/type.service"
     selector: "app-component-type",
     templateUrl: "./type.component.html",
     styleUrls: ["./type.component.css"],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class TypeComponent implements OnInit {

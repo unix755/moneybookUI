@@ -1,4 +1,4 @@
-import {Component, isDevMode, OnInit} from "@angular/core"
+import {Component, isDevMode, OnInit, ChangeDetectionStrategy} from "@angular/core"
 import {environmentDev} from "../environments/environment.dev"
 import {environmentProd} from "../environments/environment.prod"
 import {ENVIRONMENT} from "./share/definition/environment"
@@ -7,6 +7,7 @@ import {ENVIRONMENT} from "./share/definition/environment"
     selector: "app-root",
     templateUrl: "./app.component.html",
     styleUrls: ["./app.component.css"],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class AppComponent implements OnInit {

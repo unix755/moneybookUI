@@ -1,4 +1,4 @@
-import {Component, EventEmitter, OnInit, Output} from "@angular/core"
+import {Component, EventEmitter, OnInit, Output, ChangeDetectionStrategy} from "@angular/core"
 import {HttpErrorResponse} from "@angular/common/http"
 import {NzMessageService} from "ng-zorro-antd/message"
 import {TypeService} from "../../service/type.service"
@@ -14,6 +14,7 @@ import {TransactionStatus} from "../../share/definition/transactionStatus"
     selector: "app-component-transaction-editor",
     templateUrl: "./transaction-editor.component.html",
     styleUrls: ["./transaction-editor.component.css"],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class TransactionEditorComponent implements OnInit {

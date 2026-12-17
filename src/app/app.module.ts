@@ -4,7 +4,7 @@ import {BrowserModule} from "@angular/platform-browser"
 import {NoopAnimationsModule} from "@angular/platform-browser/animations"
 import {FormsModule} from "@angular/forms"
 import zh from "@angular/common/locales/zh"
-import {provideHttpClient} from "@angular/common/http"
+import {provideHttpClient, withXhr} from "@angular/common/http"
 import {registerLocaleData} from "@angular/common"
 
 // ant design 模块
@@ -42,6 +42,8 @@ import {TypeService} from "./service/type.service"
 import {AccountService} from "./service/account.service"
 import {TransactionService} from "./service/transaction.service"
 import {ProductService} from "./service/product.service"
+import { provideNzDateFnsAdapter } from 'ng-zorro-antd/core/time';
+
 
 // 指定日期时间显示格式
 registerLocaleData(zh)
@@ -83,7 +85,7 @@ registerLocaleData(zh)
         ProductService,
         TypeService,
         AccountService,
-        provideHttpClient()
+        provideHttpClient(withXhr()), provideNzDateFnsAdapter()
     ],
     bootstrap: [AppComponent]
 })

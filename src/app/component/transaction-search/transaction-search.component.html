@@ -3,7 +3,7 @@
 <div nz-flex nzGap="small" nzVertical>
   <!--查询条件输入框-->
   <div nz-flex nzVertical nzJustify="space-between" nzGap="small" nzWrap="wrap">
-    <nz-input-group [nzPrefix]="prefixIcon">
+    <nz-input-group>
       <ng-template #prefixIcon><span nz-icon nzType="search"></span></ng-template>
       <input [(ngModel)]="bindKeyword" nz-input placeholder="输入查询交易标题关键词"/>
     </nz-input-group>

@@ -1,10 +1,11 @@
-import {Component, EventEmitter, Output} from "@angular/core"
+import {Component, EventEmitter, Output, ChangeDetectionStrategy} from "@angular/core"
 import {PRODUCT} from "../../share/definition/product"
 
 @Component({
     selector: "app-component-product-editor",
     templateUrl: "./product-editor.component.html",
     styleUrls: ["./product-editor.component.css"],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class ProductEditorComponent {

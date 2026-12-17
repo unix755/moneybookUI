@@ -1,4 +1,4 @@
-import {Component, OnInit, ViewChild} from "@angular/core"
+import {Component, OnInit, ViewChild, ChangeDetectionStrategy} from "@angular/core"
 import {NzMessageService} from "ng-zorro-antd/message"
 import {HttpErrorResponse} from "@angular/common/http"
 import {PRODUCT, ProductTableHeaders} from "../../share/definition/product"
@@ -9,6 +9,7 @@ import {ProductEditorComponent} from "../product-editor/product-editor.component
     selector: "app-component-product",
     templateUrl: "./product.component.html",
     styleUrls: ["./product.component.css"],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 

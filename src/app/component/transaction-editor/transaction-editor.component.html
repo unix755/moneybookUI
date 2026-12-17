@@ -25,7 +25,7 @@
             <nz-select [(ngModel)]="bindProducts" nzAllowClear nzMode="multiple" nzPlaceHolder="选择商品"
               [nzDropdownMatchSelectWidth]="false" [compareWith]="compareWith">
               @for (d of products; track d) {
-                <nz-option [nzLabel]="d?.name" [nzValue]="d"></nz-option>
+                <nz-option [nzLabel]="$safeNavigationMigration(d?.name)" [nzValue]="d"></nz-option>
               }
             </nz-select>
           </td>

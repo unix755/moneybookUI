@@ -1,4 +1,4 @@
-import {Component, OnInit, ViewChild} from "@angular/core"
+import {Component, OnInit, ViewChild, ChangeDetectionStrategy} from "@angular/core"
 import {NzMessageService} from "ng-zorro-antd/message"
 import {HttpErrorResponse} from "@angular/common/http"
 import {TRANSACTION_STATUS, TransactionStatus} from "../../share/definition/transactionStatus"
@@ -17,6 +17,7 @@ import {AccountService} from "../../service/account.service"
     selector: "app-component-transaction-search",
     templateUrl: "./transaction-search.component.html",
     styleUrls: ["./transaction-search.component.css"],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class TransactionSearchComponent implements OnInit {

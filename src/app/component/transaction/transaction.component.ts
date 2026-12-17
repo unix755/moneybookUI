@@ -1,4 +1,4 @@
-import {Component, OnInit, ViewChild} from "@angular/core"
+import {Component, OnInit, ViewChild, ChangeDetectionStrategy} from "@angular/core"
 import {TransactionService} from "../../service/transaction.service"
 import {NzMessageService} from "ng-zorro-antd/message"
 import {HttpErrorResponse} from "@angular/common/http"
@@ -10,6 +10,7 @@ import {TRANSACTION_INPUT, TRANSACTION_OUTPUT, TransactionTableHeaders} from "..
     selector: "app-component-transaction",
     templateUrl: "./transaction.component.html",
     styleUrls: ["./transaction.component.css"],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 

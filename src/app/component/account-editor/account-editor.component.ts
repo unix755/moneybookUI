@@ -1,10 +1,11 @@
-import {Component, EventEmitter, Output} from "@angular/core"
+import {Component, EventEmitter, Output, ChangeDetectionStrategy} from "@angular/core"
 import {ACCOUNT} from "../../share/definition/account"
 
 @Component({
     selector: "app-component-account-editor",
     templateUrl: "./account-editor.component.html",
     styleUrls: ["./account-editor.component.css"],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class AccountEditorComponent {
