@@ -32,7 +32,7 @@ function rm(path) {
 }
 
 function build() {
-    run("npx -y bun install")
+    run("bun run init || npx run init")
     run("ng build")
 }
 
