@@ -1,7 +1,6 @@
 // angular 模块
 import {NgModule} from "@angular/core"
 import {BrowserModule} from "@angular/platform-browser"
-import {NoopAnimationsModule} from "@angular/platform-browser/animations"
 import {FormsModule} from "@angular/forms"
 import zh from "@angular/common/locales/zh"
 import {provideHttpClient, withXhr} from "@angular/common/http"
@@ -21,6 +20,7 @@ import {NzStatisticModule} from "ng-zorro-antd/statistic"
 import {NzIconModule} from "ng-zorro-antd/icon"
 import {NzFlexModule} from "ng-zorro-antd/flex"
 import {HomeOutline, SearchOutline, TableOutline} from "@ant-design/icons-angular/icons"
+import {provideNzDateFnsAdapter} from 'ng-zorro-antd/core/time'
 
 // 页面模块
 import {AppComponent} from "./app.component"
@@ -42,7 +42,6 @@ import {TypeService} from "./service/type.service"
 import {AccountService} from "./service/account.service"
 import {TransactionService} from "./service/transaction.service"
 import {ProductService} from "./service/product.service"
-import { provideNzDateFnsAdapter } from 'ng-zorro-antd/core/time';
 
 
 // 指定日期时间显示格式
