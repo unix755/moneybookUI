@@ -1,0 +1,37 @@
+<!--对话框-->
+<nz-modal [nzTitle]="title" nzWidth [(nzVisible)]="isVisible" [nzOkDisabled]="isDataOK()"
+          (nzOnOk)="okButton()" (nzOnCancel)="cancelButton()">
+    <!--对话框内容-->
+    <div *nzModalContent>
+        <nz-table [nzData]="[{}]" [nzShowPagination]="false">
+            <!--两行不显示的空表头-->
+            <thead>
+                @if (false) {
+                    <tr>
+                        <th></th>
+                        <th></th>
+                    </tr>
+                }
+            </thead>
+            <!--用于填写的表内容-->
+            <tbody>
+            <tr>
+                <td>名称</td>
+                <td><input [(ngModel)]="data.name" nz-input/></td>
+            </tr>
+            <tr>
+                <td>号码</td>
+                <td><input [(ngModel)]="data.number" nz-input/></td>
+            </tr>
+            <tr>
+                <td>类型</td>
+                <td><input [(ngModel)]="data.type" nz-input/></td>
+            </tr>
+            <tr>
+                <td>资金</td>
+                <td><input [(ngModel)]="data.funds" nz-input type="number"/></td>
+            </tr>
+            </tbody>
+        </nz-table>
+    </div>
+</nz-modal>

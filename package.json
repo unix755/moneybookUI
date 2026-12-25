@@ -1,0 +1,33 @@
+{
+  "name": "moneybookui",
+  "version": "1.1.3",
+  "description": "",
+  "main": "src/main.ts",
+  "scripts": {
+    "init": "bun install || npx -y bun install",
+    "update": "bun update || npx -y bun update",
+    "start": "ng serve --configuration=production --host 127.0.0.1",
+    "dev": "ng serve --configuration=development --host 127.0.0.1",
+    "build": "bun build.js || node build.js"
+  },
+  "dependencies": {
+    "@angular/animations": "^22.3.4",
+    "@angular/common": "^22.3.4",
+    "@angular/compiler": "^22.3.4",
+    "@angular/core": "^22.3.4",
+    "@angular/forms": "^22.3.4",
+    "@angular/platform-browser": "^22.3.4",
+    "@angular/router": "^22.3.4",
+    "@ant-design/icons-angular": "^22.1.1",
+    "ng-zorro-antd": "^22.2.1",
+    "rxjs": "^7.8.2",
+    "tslib": "^2.9.1",
+    "zone.js": "^0.16.4"
+  },
+  "devDependencies": {
+    "@angular/build": "^22.3.2",
+    "@angular/cli": "^22.3.2",
+    "@angular/compiler-cli": "^22.3.4",
+    "@types/node": "^26.6.12"
+  }
+}

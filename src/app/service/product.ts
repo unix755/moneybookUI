@@ -1,0 +1,38 @@
+import {Injectable} from "@angular/core"
+import {HttpClient} from "@angular/common/http"
+import {lastValueFrom, retry} from "rxjs"
+import {PRODUCT} from "../share/definition/product"
+import {server} from "../app"
+
+@Injectable()
+export class ProductService {
+    url1 = new URL("/product", server).toString()
+
+    constructor(private http: HttpClient) {
+    }
+
+    async createProduct(productBody: PRODUCT) {
+        return await lastValueFrom(this.http.post<PRODUCT>(this.url1, productBody).pipe(retry(3)))
+            .then(a => a)
+            .catch(error => Promise.reject(error))
+    }
+
+    async updateProduct(productBody: PRODUCT) {
+        return await lastValueFrom(this.http.put<PRODUCT>(this.url1, productBody).pipe(retry(3)))
+            .then(a => a)
+            .catch(error => Promise.reject(error))
+    }
+
+    async deleteProduct(id: Set<string>) {
+        return await lastValueFrom(this.http.delete<{ count: number }>
+        (this.url1, {params: {"id": Array.from(id)}}).pipe(retry(3)))
+            .then(resp => resp)
+            .catch(error => Promise.reject(error))
+    }
+
+    async readProduct() {
+        return await lastValueFrom(this.http.get<PRODUCT[]>(this.url1).pipe(retry(3)))
+            .then(as => as)
+            .catch(error => Promise.reject(error))
+    }
+}
