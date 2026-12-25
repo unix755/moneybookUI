@@ -74,11 +74,11 @@
                     新建
                 </button>
                 <button nz-button nzType="primary" [disabled]="selectedIds.size === 0" [nzLoading]="isLoading"
-                        (click)="updateDataStatus('FINISHED')">
+                        (click)="updateDataStatus('已完成')">
                     标记为已完成
                 </button>
                 <button nz-button nzType="primary" [disabled]="selectedIds.size === 0" [nzLoading]="isLoading"
-                        (click)="updateDataStatus('UNFINISHED')">
+                        (click)="updateDataStatus('未完成')">
                     标记为未完成
                 </button>
             </div>

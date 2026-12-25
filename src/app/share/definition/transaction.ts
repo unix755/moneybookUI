@@ -95,9 +95,27 @@ let TransactionTableHeaders: transaction_table_header[] = [
     }
 ]
 
+interface TRANSACTION_STATUS {
+    key: string
+    value: string
+}
+
+let TransactionStatus: TRANSACTION_STATUS[] = [
+    {
+        key: "已完成",
+        value: "已完成"
+    },
+    {
+        key: "未完成",
+        value: "未完成"
+    }
+]
+
 export {
     TRANSACTION,
     TRANSACTION_INPUT,
     TRANSACTION_OUTPUT,
-    TransactionTableHeaders
+    TransactionTableHeaders,
+    TransactionStatus,
+    TRANSACTION_STATUS
 }

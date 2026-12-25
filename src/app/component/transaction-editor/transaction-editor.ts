@@ -7,8 +7,7 @@ import {ProductService} from "../../service/product"
 import {TYPE} from "../../share/definition/type"
 import {ACCOUNT} from "../../share/definition/account"
 import {PRODUCT} from "../../share/definition/product"
-import {TRANSACTION_INPUT, TRANSACTION_OUTPUT} from "../../share/definition/transaction"
-import {TransactionStatus} from "../../share/definition/transactionStatus"
+import {TRANSACTION_INPUT, TRANSACTION_OUTPUT, TransactionStatus} from "../../share/definition/transaction"
 
 @Component({
     selector: "app-component-transaction-editor",
